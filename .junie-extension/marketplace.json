@@ -11,6 +11,25 @@
   },
   "extensions": [
     {
+      "name": "flickdirect-movies",
+      "source": "./extensions/flickdirect-movies",
+      "description": "Movie and TV facts, international dates and ratings, credits-scene notices, news, reviews, interviews, videos and podcasts through FlickDirect's public read-only MCP service.",
+      "version": "1.5.22",
+      "author": {
+        "name": "FlickDirect Inc"
+      },
+      "homepage": "https://flickdirect.com/connect.aspx",
+      "keywords": [
+        "movies",
+        "television",
+        "international-release-dates",
+        "ratings",
+        "reviews",
+        "interviews",
+        "mcp"
+      ]
+    },
+    {
       "name": "php-engineer",
       "source": "./extensions/php-engineer",
       "description": "PHP 8.x policy & pitfalls: strict types, enums, readonly, match, PHPStan discipline, and security. Catches the traps LLMs miss — type coercion, foreach-by-reference leak, readonly mutation through references, DateTime aliasing, PDO emulation mode.",
