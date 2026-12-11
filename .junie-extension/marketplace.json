@@ -172,6 +172,25 @@
         "mobile-mcp",
         "adb"
       ]
+    },
+    {
+      "name": "revyl",
+      "source": "./extensions/revyl",
+      "description": "Cloud iOS and Android devices, cloud browsers and Atlas app maps via Revyl's hosted MCP server (OAuth). Start a device session, take screenshots, tap and type, read device logs and network requests, run Revyl end-to-end tests, and search Atlas for an app's screens and flows.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Revyl"
+      },
+      "category": "mobile",
+      "homepage": "https://revyl.com",
+      "keywords": [
+        "mobile",
+        "ios",
+        "android",
+        "testing",
+        "mcp",
+        "revyl"
+      ]
     }
   ]
 }
