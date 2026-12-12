@@ -172,6 +172,23 @@
         "mobile-mcp",
         "adb"
       ]
+    },
+    {
+      "name": "shop-nobi",
+      "source": "./extensions/shop-nobi",
+      "description": "Read-only US retail product lookup for checking offers, catalog details, and availability.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Locusive"
+      },
+      "category": "documentation",
+      "homepage": "https://github.com/Locusive/shop-nobi-claude-plugin",
+      "keywords": [
+        "retail",
+        "catalog",
+        "products",
+        "mcp"
+      ]
     }
   ]
 }

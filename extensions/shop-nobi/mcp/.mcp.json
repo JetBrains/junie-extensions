@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "Shop Nobi": {
+      "url": "https://api.nobi.ai/v1/shop/mcp"
+    }
+  }
+}
