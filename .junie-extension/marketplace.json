@@ -152,8 +152,7 @@
         "flyway",
         "liquibase"
       ]
-    }
-  ,
+    },
     {
       "name": "android-engineer",
       "source": "./extensions/android-engineer",
@@ -171,6 +170,24 @@
         "mvvm",
         "mobile-mcp",
         "adb"
+      ]
+    },
+    {
+      "name": "free-search",
+      "source": "./extensions/free-search",
+      "description": "Zero-config web search, page fetch, and live engine health probes — 25 keyless engines with failure-aware fallback and consensus fan-out. No API key, no account.",
+      "version": "1.0.0",
+      "author": {
+        "name": "terry2010"
+      },
+      "category": "search",
+      "homepage": "https://github.com/terry2010/junie-free-search",
+      "keywords": [
+        "web-search",
+        "keyless",
+        "consensus-search",
+        "mcp",
+        "no-api-key"
       ]
     }
   ]
