@@ -135,6 +135,40 @@
       ]
     },
     {
+      "name": "tanqory-store",
+      "source": "./extensions/tanqory-store",
+      "description": "Search products, check inventory and preview changes in one Tanqory store selected during OAuth.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Tanqory"
+      },
+      "category": "commerce",
+      "homepage": "https://docs.tanqory.com/connectors/",
+      "keywords": [
+        "tanqory",
+        "mcp",
+        "ecommerce",
+        "inventory"
+      ]
+    },
+    {
+      "name": "tanqory-partners",
+      "source": "./extensions/tanqory-partners",
+      "description": "Inspect Tanqory development stores, theme versions and validation results before submitting a theme.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Tanqory"
+      },
+      "category": "commerce",
+      "homepage": "https://docs.tanqory.com/connectors/tools/",
+      "keywords": [
+        "tanqory",
+        "mcp",
+        "ecommerce",
+        "themes"
+      ]
+    },
+    {
       "name": "sql-engineer",
       "source": "./extensions/sql-engineer",
       "description": "SQL and database migrations: Flyway/Liquibase, query optimization, indexing strategies, safe schema changes, and raw SQL best practices.",
