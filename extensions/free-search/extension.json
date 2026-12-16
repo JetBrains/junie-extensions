@@ -1,0 +1,4 @@
+{
+  "name": "free-search",
+  "description": "Zero-config web search, page fetch, and live engine health probes. 25 keyless engines with failure-aware fallback and consensus fan-out — no API key, no account."
+}
