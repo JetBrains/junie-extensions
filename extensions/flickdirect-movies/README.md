@@ -2,6 +2,8 @@
 
 Research movies and television with FlickDirect's public, read-only MCP service. Get answers grounded in published movie facts and original coverage, with canonical source links.
 
+Browse Flick After Dark double features, archived lineups, staff picks and Cult Vault film guides. Search upcoming and now-playing lists by title and date range. Title searches recognize a missing leading article, and article searches favor exact phrases and check sequel numbers.
+
 ## Connection
 
 - Endpoint: https://connect.flickdirect.com/mcp

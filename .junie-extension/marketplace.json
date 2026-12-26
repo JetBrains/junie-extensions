@@ -13,8 +13,8 @@
     {
       "name": "flickdirect-movies",
       "source": "./extensions/flickdirect-movies",
-      "description": "Movie and TV facts, international dates and ratings, credits-scene notices, news, reviews, interviews, videos and podcasts through FlickDirect's public read-only MCP service.",
-      "version": "1.5.22",
+      "description": "Movie and TV facts, release dates, ratings, trivia, reviews, videos, podcasts and Flick After Dark double features.",
+      "version": "1.5.27",
       "author": {
         "name": "FlickDirect Inc"
       },
