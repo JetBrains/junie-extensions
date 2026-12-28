@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "browserlol": {
+      "url": "https://api.browser.lol/mcp"
+    }
+  }
+}

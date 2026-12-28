@@ -172,6 +172,23 @@
         "mobile-mcp",
         "adb"
       ]
+    },
+    {
+      "name": "browserlol",
+      "source": "./extensions/browserlol",
+      "description": "Work on websites and check deployed pages in a cloud browser the user can watch and take over, via the Browser.lol MCP",
+      "version": "1.0.0",
+      "author": {
+        "name": "Browser.lol"
+      },
+      "category": "browser",
+      "homepage": "https://github.com/JetBrains/junie-extensions/tree/main/extensions/browserlol",
+      "keywords": [
+        "browser",
+        "mcp",
+        "web-testing",
+        "browser.lol"
+      ]
     }
   ]
 }
