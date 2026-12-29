@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "flickdirect-movies": {
+      "url": "https://connect.flickdirect.com/mcp"
+    }
+  }
+}

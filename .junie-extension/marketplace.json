@@ -11,6 +11,25 @@
   },
   "extensions": [
     {
+      "name": "flickdirect-movies",
+      "source": "./extensions/flickdirect-movies",
+      "description": "Movie and TV facts, release dates, ratings, trivia, reviews, videos, podcasts and Flick After Dark double features.",
+      "version": "1.5.27",
+      "author": {
+        "name": "FlickDirect Inc"
+      },
+      "homepage": "https://flickdirect.com/connect.aspx",
+      "keywords": [
+        "movies",
+        "television",
+        "international-release-dates",
+        "ratings",
+        "reviews",
+        "interviews",
+        "mcp"
+      ]
+    },
+    {
       "name": "php-engineer",
       "source": "./extensions/php-engineer",
       "description": "PHP 8.x policy & pitfalls: strict types, enums, readonly, match, PHPStan discipline, and security. Catches the traps LLMs miss — type coercion, foreach-by-reference leak, readonly mutation through references, DateTime aliasing, PDO emulation mode.",
